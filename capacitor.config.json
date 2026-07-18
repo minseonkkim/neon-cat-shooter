@@ -1,0 +1,9 @@
+{
+  "appId": "com.minsun.neoncatshooter",
+  "appName": "네온냥 슈터",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#06040f",
+    "allowMixedContent": false
+  }
+}
